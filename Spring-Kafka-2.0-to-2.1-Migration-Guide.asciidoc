@@ -1,0 +1,12 @@
+##  JSON Deserializers and MessageConverters
+
+In accordance with https://pivotal.io/security/cve-2017-4995[CVE-2017-4995], only classes in `java.util` and `java.lang` will be deserialized by default; to deserialize (trust) other packages, use the `addTrustedPackages` method on the deserializer or in a customized `DefaultJackson2TypeMapper` for the message converter.
+For the `JsonDeserializer`, the packages can be provided in the Kafka consumer config in property `JsonDeserializer.TRUSTED_PACKAGES`.
+
+##  Apache Kafka Streams 1.0.0
+
+Since version _1.0.0_, some Kafka Streams API has been renamed.
+To align with that change, the Spring for Kafka high level API for Streams has been changed to use a new API and renamed respectively.
+The `KStreamBuilderFactoryBean` now is called like `StreamsBuilderFactoryBean` and it now produces `StreamsBuilder` instance instead of deprecated `KStreamBuilder`.
+The bean for the `StreamsBuilderFactoryBean` populated by the `@EnableKafkaStreams` process, has been renamed from the `defaultKStreamBuilder` to the `defaultKafkaStreamsBuilder`.
+The global constant for that name is now like `KafkaStreamsDefaultConfiguration.DEFAULT_STREAMS_BUILDER_BEAN_NAME`.
