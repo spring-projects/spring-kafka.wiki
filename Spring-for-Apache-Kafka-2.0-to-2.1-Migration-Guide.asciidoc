@@ -6,7 +6,7 @@ For the `JsonDeserializer`, the packages can be provided in the Kafka consumer c
 ##  Apache Kafka Streams 1.0.0
 
 Since version _1.0.0_, some Kafka Streams API has been renamed.
-To align with that change, the Spring for Kafka high level API for Streams has been changed to use a new API and renamed respectively.
-The `KStreamBuilderFactoryBean` now is called like `StreamsBuilderFactoryBean` and it now produces `StreamsBuilder` instance instead of deprecated `KStreamBuilder`.
+To align with that change, the Spring for Apache Kafka high level API for Streams has been changed to use a new API and renamed respectively.
+The `KStreamBuilderFactoryBean` now is named `StreamsBuilderFactoryBean` and it now produces a `StreamsBuilder` instance instead of the deprecated `KStreamBuilder`.
 The bean for the `StreamsBuilderFactoryBean` populated by the `@EnableKafkaStreams` process, has been renamed from the `defaultKStreamBuilder` to the `defaultKafkaStreamsBuilder`.
-The global constant for that name is now like `KafkaStreamsDefaultConfiguration.DEFAULT_STREAMS_BUILDER_BEAN_NAME`.
+The global constant for that name is now `KafkaStreamsDefaultConfiguration.DEFAULT_STREAMS_BUILDER_BEAN_NAME`.
