@@ -1,0 +1,1 @@
+See the class/package changes in the [What's New?](https://docs.spring.io/spring-kafka/docs/2.2.x/reference/html/whats-new-part.html#_class_package_changes)
